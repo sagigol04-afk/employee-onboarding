@@ -1,0 +1,6 @@
+# employee data - never commit
+employees.csv
+onboarding.log
+.onboarding_draft.json
+__pycache__/
+*.pyc
